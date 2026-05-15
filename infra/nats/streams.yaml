@@ -1,0 +1,31 @@
+streams:
+  SYNDICATE_EVENTS:
+    subjects:
+      - agent.*.*
+      - team.*.*
+      - mission.*.*
+      - signal.*.*
+      - artifact.*.*
+      - memory.*.*
+      - codex.*.*
+      - openclaw.*.*
+      - improvement.*.*
+    retention: limits
+    max_age: 30d
+    storage: file
+
+  SYNDICATE_AUDIT:
+    subjects:
+      - tool.*.*
+      - approval.*.*
+      - security.*.*
+    retention: limits
+    max_age: 180d
+    storage: file
+
+  SYNDICATE_DLQ:
+    subjects:
+      - deadletter.>
+    retention: limits
+    max_age: 30d
+    storage: file

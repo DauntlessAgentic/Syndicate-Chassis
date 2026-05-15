@@ -8,12 +8,14 @@ if [ ! -f package.json ]; then
   exit 0
 fi
 
-if [ -f package-lock.json ]; then
+if [ -f pnpm-lock.yaml ]; then
+  pnpm install --frozen-lockfile
+elif [ -f package-lock.json ]; then
   npm ci
 else
-  npm install
+  pnpm install
 fi
 
 if node -e "const p=require('./package.json'); process.exit(p.scripts && p.scripts['setup:browsers'] ? 0 : 1)" >/dev/null 2>&1; then
-  npm run setup:browsers
+  pnpm run setup:browsers
 fi

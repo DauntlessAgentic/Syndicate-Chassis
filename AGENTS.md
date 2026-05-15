@@ -11,7 +11,7 @@
 
 Syndicate Chassis is a new local-first agent habitat project.
 
-Right now this repo is architecture-first. It has the target architecture and a small Agentic Chassis harness, but it does not yet have the TypeScript app scaffold.
+Right now this repo has the target architecture, a small Agentic Chassis harness, and the first TypeScript local-spine scaffold.
 
 ## Start Here
 
@@ -33,7 +33,16 @@ Right now this repo is architecture-first. It has the target architecture and a 
 
 - Treat repo docs and live files as truth.
 - Do not assume an app exists until `package.json` and app directories exist.
+- Use `TMPDIR=/tmp` for local `tsx` runners on this WSL machine.
 - Do not push unless Craig explicitly asks.
 - Do not add Linear or Symphony until validation and real work items exist.
 - Do not expose or commit local auth, Codex OAuth files, OpenClaw state, Letta data, database files, or `.env` values.
 - Keep validation evidence in the handoff.
+
+## Current Validation
+
+```bash
+scripts/agent/validate.sh
+```
+
+That command runs typecheck, unit tests, a smoke mission, Docker Compose config validation, and a production build.

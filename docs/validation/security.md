@@ -13,6 +13,4 @@
 scripts/agent/validate.sh
 ```
 
-There is no dependency audit yet because the repo has no `package.json`.
-
-When package files exist, add the real audit command here and wire it into validation if it is stable.
+Package files now exist. Add the dependency audit command after deciding whether pnpm audit noise is acceptable for this early scaffold.

@@ -4,7 +4,7 @@
 
 Syndicate Chassis is initialized as a standalone local repo with a small Agentic Chassis harness.
 
-There is no app scaffold yet. The target architecture calls for a TypeScript/Node/Next.js local console and supporting services, but the repo currently contains docs and validation only.
+The repo now has the P0 local-spine scaffold. It is not a finished runtime, but it has a runnable workspace, console, API, workers, shared packages, local service definitions, cards, Mem-Palace seeds, and validation.
 
 ## What Exists
 
@@ -15,6 +15,15 @@ There is no app scaffold yet. The target architecture calls for a TypeScript/Nod
 - design seed docs
 - security boundary docs
 - `scripts/agent/validate.sh`
+- `package.json` and `pnpm-workspace.yaml`
+- `apps/console`
+- `apps/api`
+- `apps/workers`
+- `packages/core`, `packages/nats`, `packages/codex-broker`, `packages/openclaw-adapter`, `packages/memory-broker`, `packages/tool-broker`, `packages/mastra-runtime`, `packages/qwen-broker`
+- `docker-compose.yml`
+- `decks/`
+- `mem-palace/`
+- `workspaces/openclaw/`
 
 ## Known Validation Commands
 
@@ -25,12 +34,12 @@ scripts/agent/validate.sh
 
 ## Next Good Build Step
 
-Create the P0 local spine from the target architecture:
+Turn the P0 scaffold into a live local demo:
 
-1. choose the initial TypeScript workspace shape;
-2. add package manager files;
-3. add Docker Compose for Postgres, NATS, and Letta;
-4. add the Next.js console shell;
-5. add the first real validation command.
+1. start Docker services;
+2. run API and console together;
+3. bind API health to live NATS/Postgres/Letta checks;
+4. choose OpenClaw isolation mode;
+5. enable a controlled Codex Broker demo only when Craig approves.
 
 Do not add CI, Linear, or Symphony before the local validation command proves the real repo.

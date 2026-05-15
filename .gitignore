@@ -9,11 +9,13 @@ node_modules/
 dist/
 build/
 coverage/
+*.tsbuildinfo
 
 # Local service data
 data/
-artifacts/runs/
-artifacts/tmp/
+/artifacts/runs/
+/artifacts/tmp/
+**/artifacts/tmp/
 logs/
 
 # OS and downloaded-file metadata
@@ -25,4 +27,3 @@ Thumbs.db
 .codex/
 .claude/
 .openclaw-local/
-

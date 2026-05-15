@@ -9,8 +9,8 @@ if [ ! -f package.json ]; then
 fi
 
 if node -e "const p=require('./package.json'); process.exit(p.scripts && p.scripts.dev ? 0 : 1)" >/dev/null 2>&1; then
-  exec npm run dev -- "$@"
+  exec pnpm run dev -- "$@"
 fi
 
-echo "package.json has no dev script." >&2
+echo "package.json has no root dev script. Use pnpm dev:api and pnpm dev:console in separate terminals." >&2
 exit 1

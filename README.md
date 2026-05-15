@@ -8,7 +8,7 @@ The current repo is intentionally small. It starts with the v0.5 target architec
 
 - Local path: `/home/craig/agentic-stack/syndicate-chassis`
 - GitHub remote: `https://github.com/DauntlessAgentic/Syndicate-Chassis.git`
-- App scaffold: not started yet
+- App scaffold: P0 scaffold in place
 - Harness profile: `custom`
 - Likely UI mode: `app`
 - Current source of truth: `docs/architecture/target-architecture-v0.5.md`
@@ -17,7 +17,7 @@ The current repo is intentionally small. It starts with the v0.5 target architec
 
 The v0.5 target is a local TypeScript/Node system where OpenClaw-backed resident agents coordinate through NATS, use Codex OAuth and local Qwen for low-cost reasoning, keep durable memory in Letta and a Markdown Mem-Palace, produce real artifacts, and improve cards/skills from run evidence.
 
-The first product surface is expected to be a local Next.js console, but this repo does not contain that app yet.
+The first product surface is a local Next.js console scaffold backed by a small Fastify API, worker smoke run, shared TypeScript packages, Docker service definitions, starter cards, and Mem-Palace seeds.
 
 ## Start Here
 
@@ -49,5 +49,17 @@ Run:
 scripts/agent/validate.sh
 ```
 
-This currently checks the repo-harness files and target architecture presence. It does not run app tests because there is no app scaffold yet.
+This checks the harness files, Docker Compose config, TypeScript typecheck, unit tests, smoke mission, and production build.
 
+## Local Run
+
+```bash
+pnpm install
+pnpm services:up
+pnpm dev:api
+pnpm dev:console
+```
+
+Console: `http://127.0.0.1:3000`
+
+API: `http://127.0.0.1:4000`

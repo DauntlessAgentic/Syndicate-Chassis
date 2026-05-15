@@ -25,7 +25,7 @@ Include:
 
 ## Current Pre-App Bar
 
-Until app code exists, a completed change should at least pass:
+Current validation bar:
 
 ```bash
 scripts/agent/validate.sh

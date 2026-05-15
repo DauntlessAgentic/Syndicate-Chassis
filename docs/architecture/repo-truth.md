@@ -6,20 +6,24 @@ Project: Syndicate Chassis
 
 This repo is the new home for Syndicate Chassis: a local-first agent habitat where persistent agents coordinate, use tools, remember useful lessons, produce artifacts, and improve from run evidence.
 
-The current repo is not an app scaffold yet. It is a clean starting point with:
+The current repo has a P0 app scaffold. It includes:
 
 - the v0.5 target architecture;
 - a small Agentic Chassis harness;
-- starter validation;
-- starter design and security docs.
+- TypeScript workspace packages;
+- a Next.js console scaffold;
+- a Fastify API scaffold;
+- a worker smoke mission;
+- Docker Compose for local Postgres, NATS, Letta, and optional Ollama/Qwen;
+- starter cards, Mem-Palace pages, validation, design, and security docs.
 
 ## Current Shape
 
 - Root path: `/home/craig/agentic-stack/syndicate-chassis`
 - Git remote: `https://github.com/DauntlessAgentic/Syndicate-Chassis.git`
 - Branch: `main`
-- App code: not created yet
-- Package manager: none detected yet
+- App code: `apps/console`, `apps/api`, `apps/workers`
+- Package manager: `pnpm`
 - Harness profile: `custom`
 - Likely UI mode: `app`
 
@@ -50,6 +54,10 @@ The target architecture points toward:
 - Validation: `scripts/agent/validate.sh`
 - Design seed: `DESIGN.md`
 - Security docs: `docs/security/`
+- Local services: `docker-compose.yml`
+- Cards: `decks/`
+- Mem-Palace: `mem-palace/`
+- OpenClaw workspace seeds: `workspaces/openclaw/`
 
 ## Harness Decisions
 

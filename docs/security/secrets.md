@@ -10,7 +10,7 @@
 
 ## Required Environment Variables
 
-None yet. This repo has no app scaffold and no runtime services configured.
+No production secrets yet. Local development defaults are documented in `.env.example`.
 
 Expected future secret categories:
 

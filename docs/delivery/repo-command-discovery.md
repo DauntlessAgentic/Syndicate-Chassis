@@ -2,7 +2,7 @@
 
 ## Detected Commands
 
-This repo has no package manager or app commands yet.
+This repo uses pnpm.
 
 Current validation:
 
@@ -28,18 +28,30 @@ Launch helper:
 scripts/agent/launch.sh
 ```
 
-`launch.sh` is expected to fail until an app scaffold and `dev` script exist.
+Local app commands:
+
+```bash
+pnpm install
+pnpm services:up
+pnpm dev:api
+pnpm dev:console
+pnpm dev:workers
+pnpm smoke:mission
+pnpm typecheck
+pnpm test
+pnpm build
+```
 
 ## Current Result
 
-- No `package.json` yet.
-- No app scaffold yet.
-- No dependency audit command yet.
+- `package.json` exists.
+- App scaffold exists.
+- No dependency audit command is wired yet.
 - No browser, accessibility, or visual checks yet.
 
 ## When App Code Exists
 
-Update this file with the real commands for:
+Continue updating this file with the real commands for:
 
 - install/bootstrap;
 - typecheck;

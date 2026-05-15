@@ -1,0 +1,19 @@
+{
+  "name": "@syndicate/workers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "TMPDIR=/tmp tsx src/worker.ts",
+    "smoke:mission": "TMPDIR=/tmp tsx src/smoke-mission.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@syndicate/core": "workspace:*",
+    "@syndicate/mastra-runtime": "workspace:*",
+    "@syndicate/memory-broker": "workspace:*",
+    "@syndicate/nats": "workspace:*",
+    "@syndicate/openclaw-adapter": "workspace:*"
+  }
+}
