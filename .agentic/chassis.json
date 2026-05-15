@@ -1,0 +1,56 @@
+{
+  "drivers": {
+    "claude": {
+      "enabled": false,
+      "notes": [],
+      "proof_level": "not-installed"
+    },
+    "codex": {
+      "enabled": false,
+      "notes": [
+        "No repo-local Codex driver installed yet; AGENTS.md provides the current Codex/Claude reading path."
+      ],
+      "proof_level": "not-installed"
+    }
+  },
+  "linear": {
+    "enabled": false,
+    "notes": [],
+    "project": null
+  },
+  "modules": [
+    "repo-truth",
+    "validation",
+    "design-seed",
+    "security"
+  ],
+  "notes": [
+    "Agentic Chassis retrofit applied non-destructively.",
+    "Repo is architecture-first today; no app scaffold or package manager exists yet.",
+    "Accessibility, visual QA, CI, Linear, and Symphony are deferred until real UI routes and validation commands exist."
+  ],
+  "profile": "custom",
+  "project": {
+    "description": "Local-first agent habitat and mission console, initialized with target architecture and a lean harness.",
+    "name": "Syndicate Chassis",
+    "repo_path": "/home/craig/agentic-stack/syndicate-chassis",
+    "slug": "syndicate-chassis",
+    "source": "retrofit"
+  },
+  "schema_version": "2026-05-01-r1",
+  "symphony": {
+    "enabled": false,
+    "notes": [],
+    "readiness": "not-ready"
+  },
+  "ui_mode": "app",
+  "validation": {
+    "commands": [
+      "scripts/agent/validate.sh"
+    ],
+    "notes": [
+      "Current validation checks repo-harness files and architecture anchors only.",
+      "Add package and app validation after the TypeScript workspace is scaffolded."
+    ]
+  }
+}

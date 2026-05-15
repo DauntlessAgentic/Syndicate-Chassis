@@ -1,0 +1,28 @@
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+.next/
+dist/
+build/
+coverage/
+
+# Local service data
+data/
+artifacts/runs/
+artifacts/tmp/
+logs/
+
+# OS and downloaded-file metadata
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Agent/tool local state
+.codex/
+.claude/
+.openclaw-local/
+
